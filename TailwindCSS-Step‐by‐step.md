@@ -7,27 +7,27 @@ All TailwindCSS short-cuts correspond directly with a CSS style.
 
 Example of tailwind config file customizations:
 
-`/** @type {import('tailwindcss').Config} / `
-`export default { `
-`content: ["./index.html", "./src/**/.{js,ts,jsx,tsx}"],`
-`theme:{`
-`extend:{`
-`fontFamily:{`
-`ubuntu:["Ubuntu","sans-serif"],`
-`capras:["Caprasimo","cursive"],`
-`},`
-`colors:{`
-`customGreen:"#73b38b",`
-`customGray:"#acbc9c",`
-`customGreenStart:"rgba(196, 220, 164, 1)",`
-`customGreenMid:"rgba(186, 213, 164, 1)",`
-`customGreenEnd:"rgba(148, 203, 156, 1)",`
-`},`
+`/** @type {import('tailwindcss').Config} / 
+export default { 
+content: ["./index.html", "./src/**/.{js,ts,jsx,tsx}"],
+theme:{
+extend:{
+fontFamily:{
+ubuntu:["Ubuntu","sans-serif"],
+capras:["Caprasimo","cursive"],
+},
+colors:{
+customGreen:"#73b38b",
+customGray:"#acbc9c",
+customGreenStart:"rgba(196, 220, 164, 1)",
+customGreenMid:"rgba(186, 213, 164, 1)",
+customGreenEnd:"rgba(148, 203, 156, 1)",
+},
 
-`,}`
-`,plugins:[],`
+,}
+,plugins:[],
 
-`};`
+};`
 
 You can take any tailwind shortcut example h for height and say h-[ 10rem ] and put a custom size in brackets.
 
